@@ -12,12 +12,6 @@ I lead the experimentation agenda for Global App Platforms, the teams behind the
 - **Causal inference:** answers for when randomization isn't possible
 - **From lift to P&L:** test effects translated into revenue, cost and budget, with an honest range of uncertainty
 
-## Selected work
-
-- **[From lift to P&L simulator](https://lasinskas-me.vercel.app/en/)**: play with traffic, conversion and value to see what a test result is worth
-- **[Sales incentive policy at Flash](https://lasinskas-me.vercel.app/projects/)**: designed and launched it; salesperson conversion went from 30% to 50% in 3 months
-- **[White to Move](https://github.com/guilasinskas/white-to-move)**: a local chess workbench to play, analyze and study openings, built with TypeScript and Stockfish
-
 ## Writing and talks
 
 Content in Portuguese.
